@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "318164396848",
+    "project_id": "nextalk-a3851",
+    "storage_bucket": "nextalk-a3851.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:318164396848:android:33a5004bd179d960dbf6f5",
+        "android_client_info": {
+          "package_name": "com.example.nex_talk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "318164396848-te57hq9jqoa5p786gas2hhiskfblqqe2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.nex_talk",
+            "certificate_hash": "680099c308bbc8f4363ce4aa1bc12ad08edc22e1"
+          }
+        },
+        {
+          "client_id": "318164396848-ji53pjjg7hbboaf495km9io7h9kpvdg5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwAHfYl7JvNv3dCatvXXADF9KC-SBsJww"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "318164396848-ji53pjjg7hbboaf495km9io7h9kpvdg5.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "318164396848-1kmh2ljcuuejnqkvip5jdgsue18pa9cd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.nexTalk"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
